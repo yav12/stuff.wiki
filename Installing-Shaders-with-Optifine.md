@@ -14,7 +14,7 @@ After you find the shaders you want to use, download it and save it somewhere (y
 
 ## Get Optifine
 
-To be able to utilize these shaders, you will need optifine. Please note optifine is known to cause several unexplainable problems in modded minecraft. You can get optifine from their [website](https://optifine.net/downloads) (you may need to press "show all versions"). A tool like [FastForward](https://github.com/FastForwardTeam/FastForward) can help skip through the ads instantly and not waste your time. Be sure you select the latest version of optifine for the version of minecraft you want to play.
+To be able to utilize these shaders, you will need optifine. Please note optifine is known to cause several unexplainable problems in modded minecraft, even after its been removed. You can get optifine from their [website](https://optifine.net/downloads) (you may need to press "show all versions"). A tool like [FastForward](https://github.com/FastForwardTeam/FastForward) can help skip through the ads instantly and not waste your time. Be sure you select the latest version of optifine for the version of minecraft you want to play.
 
 NOTE: dont mess with that optiforge stuff its a fraud
 
